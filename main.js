@@ -51,8 +51,7 @@
     else return '';
     return `<figure class="reel ${cls}">
       <div class="reel__frame">${media}</div>
-      <figcaption><div><h3>${esc(w.title)}</h3><span class="mono">${esc(w.meta || '')}</span></div>
-      ${i ? `<a class="mono" href="${esc(i.link)}" target="_blank" rel="noopener" data-cursor="hover">Instagram ↗</a>` : ''}</figcaption>
+      ${i ? `<figcaption><a class="mono" href="${esc(i.link)}" target="_blank" rel="noopener" data-cursor="hover">Watch on Instagram ↗</a></figcaption>` : ''}
     </figure>`;
   }).join('');
 

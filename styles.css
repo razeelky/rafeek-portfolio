@@ -179,7 +179,7 @@ h2{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,6.4vw,5.6rem)
 .reel__inner{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
 .reel--wide{grid-column:1/-1}
 .reel--wide .reel__frame{aspect-ratio:16/9}
-.reel figcaption{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:16px 4px 0}
+.reel figcaption{display:flex;justify-content:center;padding:18px 4px 0}
 .reel h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1}
 .reel figcaption .mono{color:var(--mute)}
 .reel figcaption a{color:var(--ink);border-bottom:1px solid var(--rec);padding-bottom:2px;transition:color .2s}
